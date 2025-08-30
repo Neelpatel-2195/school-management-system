@@ -1,0 +1,49 @@
+.adminTeacherConatainer {
+  margin-left: 10%;
+  margin-right: 10%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.adminTeacherList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: contents;
+}
+
+.adminTeacherCard {
+  background-color: #d4e4fa;
+  box-shadow: 1px 1px 8px 2px #888888;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.teacherImg {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.adminTeacherInfo {
+  text-align: center;
+}
+
+.adminTeacherInfo h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.adminTeacherInfo p {
+  margin: 5px 0;
+  color: #555;
+}

@@ -1,38 +1,1709 @@
-.App {
-  text-align: center;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Header */
+
+.header {
+  width: 100%;
+  height: 100px;
+  background-color: rgba(16, 21, 36, 95%);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+.header .navbar {
+  margin-left: 10%;
+  margin-left: 10%;
+  width: 80%;
+  display: grid;
+  grid-template-columns: 10% 70%;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  height: 100px;
+  position: absolute;
+  top: 0;
+}
+
+.navbar nav {
+  position: absolute;
+  right: 0;
+}
+
+.header .navbar nav ul {
+  display: flex;
+  align-items: center;
+}
+
+.header .navbar nav ul li {
+  list-style: none;
+  margin-left: 45px;
+  font-size: 18px;
+  font-weight: 400;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.header .navbar nav .nlink:hover {
+  text-align: center;
+  text-shadow: 1px 1px white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.header .navbar nav .nlink:hover::before {
+  width: 40%;
+  transition: all 0.5s ease-in-out;
+}
+
+.header .navbar nav .nlink {
+  position: relative;
+}
+
+.header .nlink::before {
+  position: absolute;
+  bottom: -10px;
+  left: 30%;
+  content: "";
+  display: block;
+  width: 0;
+  height: 3px;
+  background-color: white;
+  transition: all 0.5s ease-in-out;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  z-index: 1;
+}
+/* Footer */
+
+.footer {
+  background-color: #e6e6e7;
+  width: 100%;
+  height: 400px;
+}
+.footer .bottom {
+  margin-left: 10%;
+  margin-right: 10%;
+  width: 80%;
+  padding-top: 50px;
+  display: grid;
+  grid-template-columns: 40% 20% 20% 20%;
+}
+
+.footer .bottom p {
+  font-size: 15px;
+  margin-bottom: 25px;
+  line-height: 2;
+}
+
+.footer .bottom h2 {
+  font-size: 15px;
+  line-height: 2;
+}
+
+.footer .bottom .footerheader {
+  font-size: 22px;
+  margin-bottom: 25px;
+  margin-top: 15px;
+}
+
+.footer .bottom h2 {
+  line-height: 2;
+  text-decoration: none;
+}
+
+.footer .bottom .forth a {
+  color: #373f41;
+  margin-right: 45px;
+}
+
+.footer .forth {
+  margin-left: 60px;
+  font-size: 20px;
+}
+
+.footer hr {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.footer .copyright {
+  margin-top: 25px;
+  text-align: center;
+}
+
+/* Home */
+
+.homepage {
+  width: 100%;
+}
+
+.homepage .homefirst img {
+  width: 100%;
+  height: 550px;
+}
+
+.homepage .homefirst .homefirsttext {
+  margin-left: 10%;
+  margin-right: 10%;
+  position: absolute;
+  top: 190px;
+}
+
+.homepage .homefirst .homefirsttext h3 {
+  color: white;
+  margin-bottom: 28px;
+}
+
+.homepage .homefirst .homefirsttext h1 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.homepage .homefirst .homefirsttext .hfbtn {
+  position: absolute;
+  top: 230px;
+  width: 140px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 5px;
+  background-color: #0193dc;
+}
+
+.homepage .homesecond {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.homepage .homesecond .homesecondtext {
+  padding: 20px 0px 0px 90px;
+}
+
+.homepage .homesecond .homesecondtext h1 {
+  padding: 5px;
+  font-size: 30px;
+}
+
+.homepage .homesecond .homesecondtext h3 {
+  padding: 5px;
+  line-height: 2;
+  margin-top: 25px;
+  font-size: 15px;
+  font-weight: 100;
+  color: #919fae;
+}
+
+.homepage .homesecond .homesecondtext .hsbtn {
+  margin-top: 35px;
+  margin-left: 5px;
+  width: 160px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  background-color: #0193dc;
+}
+
+.homepage .homethird {
+  background-color: #eaeaea;
+  height: 550px;
+}
+
+.homepage .homethird h1 {
+  text-align: center;
+  font-size: 25px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.homepage .homethird .homethirdblog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 70px;
+  margin-top: 50px;
+  gap: 100px;
+}
+
+.homepage .homethird .homethirdblog div {
+  width: 100%;
+  height: 300px;
+  background-color: #d4e4fa;
+  box-shadow: 1px 1px 8px 2px #888888;
+  padding-top: 45px;
+  padding-left: 30px;
+  padding-right: 60px;
+  border-radius: 10px;
+}
+
+.homepage .homethird .homethirdblog div img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  box-shadow: 5px 10px 15px;
+}
+
+.homepage .homethird .homethirdblog h2 {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.homepage .homethird .homethirdblog p {
+  font-size: 12px;
+  color: #919fae;
+}
+
+.homepage .homeforth {
+  background-color: #2b2a2a;
+  height: 500px;
+}
+
+.homepage .homeforth h1 {
+  text-align: center;
+  font-size: 25px;
+  color: white;
+  padding-top: 40px;
+  margin-bottom: 40px;
+}
+
+.homepage .homeforth .slider {
+  margin-left: 10%;
+  margin-right: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  overflow-x: scroll;
+  scrollbar-width: none;
+}
+
+.homepage .homeforth .slider img {
+  width: 230px;
+  height: 250px;
+  border-radius: 10px;
+}
+
+.homepage .homeforth .slider div {
+  color: white;
+  text-align: center;
+  line-height: 2;
+  font-size: 20px;
+}
+
+.homepage .homefifth h1 {
+  text-align: center;
+  padding-top: 50px;
+  font-size: 25px;
+  margin-bottom: 50px;
+}
+
+.homepage .homefifth .homefifthimg {
+  display: grid;
+  grid-template-columns: 33% 33% 33%;
+  margin-left: 10%;
+  margin-right: 10%;
+  gap: 20px;
+}
+
+.homepage .homefifth .homefifthimg img {
+  border-radius: 5px;
+  width: 92%;
+  height: 300px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.homepage .homefifth .hfibtn {
+  margin-top: 40px;
+  margin-bottom: 50px;
+  width: 160px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  background-color: #0193dc;
+}
+
+.homepage .homefifth .homefifthbtn {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Gallery page */
+
+.gallerypage {
+  width: 100%;
+}
+
+.gallerypage .galleryfirst {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.gallerypage .galleryfirst h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-top: 150px;
+  margin-bottom: 40px;
+}
+
+.gallerypage .galleryfirst .galleryfirstimg {
+  display: grid;
+  grid-template-columns: 32% 31% 32%;
+  gap: 30px;
+}
+
+.gallerypage .galleryfirst .galleryfirstimg img {
+  width: 100%;
+  height: 300px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.gallerypage .btn {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  text-align: center;
+}
+
+.gallerypage .btn .sidebtn {
+  background-color: #0193dc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+  cursor: pointer;
+  border: none;
+}
+
+.gallerypage .btn .Num {
+  border-radius: 50%;
+  background-color: lightgray;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border: none;
+  font-size: 25px;
+}
+
+/* Teacher page */
+
+.teacherpage {
+  width: 100%;
+}
+
+.teacherpage .teacherfirst img {
+  width: 100%;
+}
+
+.teacherpage .teacherfirst .teacherfirsttext {
+  position: relative;
+  text-align: center;
+  bottom: 320px;
+  text-align: center;
+  color: white;
+}
+
+.teacherpage .teacherfirst .teacherfirsttext h1 {
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+.teacherpage .teacherfirst .teacherfirsttext p {
+  font-size: 20px;
+}
+
+.teacherpage .teachersecond {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 90px;
+}
+
+.teacherpage .teachersecond .teachersecondsearch {
+  position: absolute;
+  right: 10%;
+  margin-bottom: 200px;
+  background-color: rgb(235, 235, 235);
+  border-radius: 10px;
+}
+
+.teacherpage .teachersecond .teachersecondsearch input {
+  border: none;
+  width: 500px;
+  background-color: rgb(235, 235, 235);
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 10px;
+}
+
+.teacherpage .teachersecond .teachersecondsearch .fa-solid {
+  padding: 22px;
+  font-size: 18px;
+}
+
+.teacherpage hr {
+  margin-bottom: 50px;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.teacherpage .teacherthird {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.teacherpage .teacherthird .teacherthirdimg {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.teacherpage .teacherthird .teacherthirdimg div {
+  width: 100%;
+  height: 400px;
+  background-color: #ebf1ff;
+  border-radius: 10px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.teacherpage .teacherthird .teacherthirdimg div img {
+  width: 130px;
+  height: 160px;
+  margin-top: 50px;
+  margin-left: 115px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.teacherpage .teacherthird .teacherthirdimg div pre {
+  margin-left: 20px;
+  margin-right: 5px;
+  margin-top: 15px;
+}
+
+.teacherpage .teacherthird .btn {
+  margin-bottom: 50px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.teacherpage .teacherthird .btn .sidebtn {
+  background-color: #0193dc;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 25px;
+  cursor: pointer;
+  border: none;
+}
+
+.teacherpage .teacherthird .btn .Num {
+  border-radius: 50%;
+  background-color: lightgray;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  border: none;
+  font-size: 25px;
+}
+
+/* About Page */
+
+.aboutpage {
+  width: 100%;
+}
+
+.aboutpage .aboutfirst img {
+  width: 100%;
+}
+
+.aboutpage .aboutfirst .aboutfirsttext {
+  position: relative;
+  bottom: 300px;
+  text-align: center;
+  color: white;
+}
+
+.aboutpage .aboutfirst .aboutfirsttext h1 {
+  margin-bottom: 18px;
+}
+
+.aboutpage .aboutsecond {
+  margin-top: -50px;
+}
+
+.aboutpage .aboutsecond .aboutsecondouter {
+  margin-left: 10%;
+  margin-right: 10%;
+  border: 1px solid black;
+  border-radius: 5px;
+  height: 250px;
+  margin-bottom: 90px;
+}
+
+.aboutpage .aboutsecond .aboutsecondouter .innerfirst {
+  background-color: #0193dc;
+  text-align: center;
+  color: white;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  border-radius: 5px;
+}
+
+.aboutpage .aboutsecond .aboutsecondouter .innersecond {
+  text-align: center;
+  padding-top: 40px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.aboutpage .aboutsecond .aboutsecondouter .innersecond p {
+  margin-bottom: 18px;
+}
+
+/* Contact page */
+
+.contactpage {
+  width: 100%;
+}
+
+.contactpage .contactfirst img {
+  width: 100%;
+}
+
+.contactpage .contactfirst .contactfirsttext {
+  position: relative;
+  bottom: 300px;
+  text-align: center;
+  color: white;
+}
+
+.contactpage .contactfirst .contactfirsttext h1 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.contactpage .contactfirst .contactfirsttext p {
+  font-size: 18px;
+}
+
+.contactpage .contactsecond {
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.contactpage .contactsecond form .name {
+  display: flex;
+  gap: 30px;
+}
+
+.contactpage .contactsecond form .name div {
+  width: 100%;
+}
+
+.contactpage .contactsecond form #name {
+  border: none;
+  padding: 18px;
+  background-color: #ebebeb;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.contactpage .contactsecond form #email {
+  border: none;
+  padding: 18px;
+  background-color: #ebebeb;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.contactpage .contactsecond form #tel {
+  border: none;
+  padding: 18px;
+  background-color: #ebebeb;
+  border-radius: 10px;
+  width: 100%;
+  font-size: 15px;
+}
+
+.contactpage .contactsecond form #msg {
+  border: none;
+  padding: 18px;
+  background-color: #ebebeb;
+  border-radius: 10px;
+  width: 100%;
+  height: 150px;
+  font-size: 15px;
+}
+
+.contactpage .contactsecond form .formbtn {
+  display: grid;
+  text-align: center;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.contactpage .contactsecond .contectformbtn {
+  margin-top: 40px;
+  margin-bottom: 50px;
+  width: 160px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  background-color: #0193dc;
+}
+
+.contactpage .contactsecond .contactmap iframe {
+  width: 100%;
+  height: 450px;
+  margin-bottom: 80px;
+}
+
+/* Blog Page */
+
+.blogpage {
+  width: 100%;
+}
+
+.blogpage .blogfirst img {
+  width: 100%;
+}
+
+.blogpage .blogfirst .blogfirsttext {
+  position: relative;
+  bottom: 310px;
+  text-align: center;
+  color: white;
+}
+
+.blogpage .blogfirst .blogfirsttext h1 {
+  font-size: 50px;
+  margin-bottom: 25px;
+}
+
+.blogpage .blogfirst .blogfirsttext p {
+  font-size: 25px;
+}
+
+.blogpage .blogsecond h1 {
+  margin-left: 10%;
+  font-size: 30px;
+  margin-top: -80px;
+  margin-bottom: 40px;
+}
+
+.blogpage .blogsecond .blogsecondimg {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 80px;
+  display: flex;
+  gap: 40px;
+}
+
+.blogpage .blogsecond .blogsecondimg div {
+  width: 100%;
+  background-color: #d3d3d3;
+  border-radius: 5px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.blogpage .blogsecond .blogsecondimg img {
+  width: 350px;
+  height: 220px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.blogpage .blogsecond .blogsecondimg h3 {
+  margin-left: 15px;
+  margin-bottom: 15px;
+}
+
+.blogpage .blogsecond .blogsecondimg p {
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.blogpage .blogsecond .blogsecondimg span {
+  color: #0193dc;
+}
+
+.blogpage .blogthird .blogthirdimg {
+  margin-left: 10%;
+  margin-right: 10%;
+  display: flex;
+  gap: 60px;
+  margin-bottom: 50px;
+}
+
+.blogpage .blogthird .blogthirdimg .leftimg img {
+  border-radius: 5px;
+}
+
+.blogpage .blogthird .blogthirdimg .righttext {
+  padding-left: 70px;
+}
+
+.blogpage .blogthird .blogthirdimg .righttext h1 {
+  font-size: 38px;
+  margin-top: 15px;
+}
+
+.blogpage .blogthird .blogthirdimg .righttext p {
+  font-size: 15px;
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+.blogpage .blogthird .blogthirdimg .bbtn {
+  margin-top: 25px;
+  width: 160px;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 5px;
+  background-color: #0193dc;
+}
+
+.blogpage .blogforth .blogforthimg {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 80px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.blogpage .blogforth .blogforthimg div {
+  width: 100%;
+  background-color: #d3d3d3;
+  border-radius: 5px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.blogpage .blogforth .blogforthimg img {
+  width: 350px;
+  height: 220px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.blogpage .blogforth .blogforthimg h3 {
+  margin-left: 15px;
+  margin-bottom: 15px;
+}
+
+.blogpage .blogforth .blogforthimg p {
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.blogpage .blogforth .blogforthimg span {
+  color: #0193dc;
+}
+
+.blogpage .blogfifth {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 60px;
+}
+
+.blogpage .blogfifth h1 {
+  margin-bottom: 30px;
+  font-size: 25px;
+}
+
+.blogpage .blogfifth input {
+  margin-left: 0;
+  border-radius: 25px;
+  border: 1px solid #0193dc;
+  padding: 5px;
+}
+
+.blogpage .blogfifth #post1 {
+  text-align: center;
+}
+
+.blogpage .blogfifth #post2 {
+  width: 330px;
+  text-align: center;
+  margin-left: 15px;
+}
+
+.blogpage .blogfifth #post3 {
+  width: 250px;
+  text-align: center;
+}
+
+.blogpage .blogfifth #post4 {
+  width: 310px;
+  text-align: center;
+  margin-left: 15px;
+}
+
+/* Admin Pade */
+
+/* Admin Header */
+
+.admin-sidebar {
+  position: absolute;
+  top: 81px;
+  left: -250px;
+  width: 250px;
+  height: 100%;
+  background-color: rgb(16, 21, 36);
+  padding: 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: left 0.3s ease;
+  z-index: 1002;
+}
+
+.admin-sidebar .active {
+  font-weight: bold;
+  color: white;
+}
+
+.admin-sidebar h1 {
+  color: white;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.admin-sidebar.show {
+  left: 0;
+}
+
+.admin-sidebar a {
+  color: #cecdcd;
+  text-decoration: none;
+  font-size: 25px;
+  transition: 0.2s;
+}
+
+.admin-sidebar a:hover {
+  color: white;
+}
+
+.admin-header {
+  background-color: rgb(16, 21, 36);
+  padding: 0 2%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1001;
+  width: 100%;
+}
+
+.admin-header-left {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.admin-header-left a {
+  text-decoration: none;
+}
+
+.admin-menu-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  padding: 8px;
+  color: white;
+  z-index: 100;
+}
+
+.name-logo {
+  font-size: 35px;
+  color: white;
+  font-weight: bold;
+}
+
+.admin-header-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.admin-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.admin-img img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.adminlogo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  position: absolute;
+  right: 5%;
+  margin-top: -18px;
+  border: 1px solid white;
+}
+
+/* Admin Dashbord */
+
+.admin-dashboard {
+  text-align: center;
+  padding: 50px 10% 0 10%;
+}
+
+.admin-dashboard h2 {
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.welcome-img {
+  width: 256px;
+  height: 256px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin: 0 auto 10px;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.welcome-text {
+  font-size: 25px;
+  margin-bottom: 30px;
+}
+
+.dashboard-stats {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.dashboard-card {
+  background-color: #e3dedc;
+  padding: 50px 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 100%;
+  transition: transform 0.2s;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-card .card-value {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.dashboard-card .card-label {
+  margin-top: 10px;
+  font-size: 30px;
+}
+
+/* Admin Gallery */
+
+.admin-main-gallery {
+  padding: 50px 10%;
+}
+
+.admin-gallery-header h2 {
+  text-align: center;
+  font-size: 30px;
+  padding: 10px;
+}
+
+.add-image-btn {
+  text-align: end;
+  margin: 50px 0 15px 0;
+}
+
+.add-btn {
+  background-color: #008cdd;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 150px;
+}
+
+.add-btn:hover {
+  background-color: #0375b8;
+}
+
+.add-image-btn a {
+  text-decoration: none;
+  color: white;
+}
+
+.admin-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 35px;
+  margin: auto;
+}
+
+.admin-gallery-grid div {
+  background-color: #d4e4fa;
+  box-shadow: 1px 1px 8px 2px #888888;
+}
+
+.admin-gallery-item {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.admin-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  padding: 10px 10px 0 10px;
+}
+
+.admin-delete-btn {
+  background-color: rgb(16, 21, 36);
+  color: white;
+  padding: 12px 19px;
+  margin: 15px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.admin-delete-btn:hover {
+  background-color: #404954;
+}
+
+.delete-btn:hover {
+  background-color: #374151;
+}
+
+/* Admin Teacher */
+
+.admin-main-teacher {
+  margin-top: 30px;
+  margin-left: 9%;
+  margin-right: 5%;
+  margin-bottom: 100px;
+}
+
+.admin-teacher-header h2 {
+  text-align: center;
+  font-size: 30px;
+  padding: 20px;
+}
+
+.add-teacher-btn {
+  text-align: end;
+  margin-right: 5%;
+  margin-bottom: 30px;
+}
+
+.add-btn1 {
+  background-color: #008cdd;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 150px;
+}
+
+.add-btn1:hover {
+  background-color: #0375b8;
+}
+
+.add-teacher-btn a {
+  text-decoration: none;
+  color: white;
+}
+
+.admin-teacher-conatainer {
+  display: grid;
+  grid-template-columns: 30% 30% 30%;
+  gap: 35px;
+}
+
+.admin-teacher-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: contents;
+}
+
+.admin-teacher-card {
+  background-color: #d4e4fa;
+  box-shadow: 1px 1px 8px 2px #888888;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.teacher-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.admin-teacher-info {
+  text-align: center;
+}
+
+.admin-teacher-info h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.admin-teacher-info p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.action-links {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.edit-link,
+.delete-link {
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.edit-link {
+  background-color: #28a745;
+  color: white;
+}
+
+.edit-link:hover {
+  background-color: #218838;
+}
+
+.delete-link {
+  background-color: #d9534f;
+  color: white;
+}
+
+.delete-link:hover {
+  background-color: #c9302c;
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  border: 1px solid;
+}
+
+thead {
+  background-color: rgb(16, 21, 36);
+  color: white;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+th {
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f1f3f6;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: white;
+}
+
+td img {
+  width: 150px;
+  height: 150px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.description {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.4;
+  max-width: 300px;
+  margin: auto;
+}
+
+.actions i {
+  margin: 0 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.actions a {
+  color: #333;
+  margin: 0 5px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.actions a:hover {
+  color: #007bff;
+}
+
+/* Admin blog */
+
+.admin-main-blogs {
+  padding: 50px 5%;
+}
+
+.admin-blogs-header h2 {
+  text-align: center;
+  font-size: 30px;
+  padding: 10px;
+}
+
+.add-blog-btn {
+  text-align: end;
+  margin: 0 0 15px 0;
+}
+
+.add-btn2 {
+  background-color: #008cdd;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 150px;
+}
+
+.add-btn2:hover {
+  background-color: #0375b8;
+}
+
+.add-blog-btn a {
+  text-decoration: none;
+  color: white;
+}
+
+.blogs-container {
+  margin: auto;
+  overflow-x: auto;
+}
+
+/* Upload Teacher Data */
+
+.upload-teachers-section {
+  padding: 100px 5% 30px 5%;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+}
+
+.upload-teachers-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.upload-teachers-container h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.upload-teachers-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.upload-teachers-form label {
+  font-weight: bold;
+  color: black;
+  text-align: left;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.upload-teachers-form input[type="text"],
+.upload-teachers-form input[type="number"] {
+  width: 100%;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  margin-bottom: 15px;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.upload-teachers-form input[type="file"] {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.upload-teachers-form input[type="file"]::file-selector-button {
+  padding: 8px 12px;
+  margin-right: 12px;
+  background-color: #6b7280;
+  color: black;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  cursor: pointer;
+  height: 40px;
+}
+
+.upload-teachers-form button {
+  padding: 10px 16px;
+  background-color: #008cdd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.upload-teachers-form button:hover {
+  background-color: #0375b8;
+}
+
+/* Edit Teacher Data */
+
+.edit-teachers-section {
+  padding: 100px 5% 30px 5%;
+  transition: margin-left 0.3s ease;
+}
+
+.edit-teachers-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.edit-teachers-container h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.edit-teachers-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.edit-teachers-form label {
+  font-weight: bold;
+  color: black;
+  text-align: left;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.edit-teachers-form input[type="text"],
+.edit-teachers-form input[type="number"] {
+  width: 100%;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  margin-bottom: 15px;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.edit-teachers-form input[type="file"] {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+.edit-teachers-form input[type="file"]::file-selector-button {
+  padding: 8px 12px;
+  margin-right: 12px;
+  background-color: #6b7280;
+  color: black;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  cursor: pointer;
+  height: 40px;
+}
+
+.edit-teacher-img {
+  width: 200px;
+  height: 200px;
+}
+
+.edit-teachers-form button {
+  padding: 10px 16px;
+  background-color: #008cdd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.edit-teachers-form button:hover {
+  background-color: #0375b8;
+}
+
+/* Upload Blog Data  */
+
+.upload-blogs-section {
+  padding: 100px 5% 30px 5%;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+}
+
+.upload-blogs-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.upload-blogs-container h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.upload-blogs-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+}
+
+.upload-blogs-form label {
+  font-weight: bold;
+  color: black;
+  text-align: left;
+  margin-top: 15px;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.upload-blogs-form input[type="text"] {
+  width: 100%;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  margin-bottom: 15px;
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 6px;
+}
+
+.upload-blogs-form input[type="file"] {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.upload-blogs-form input[type="file"]::file-selector-button {
+  padding: 8px 12px;
+  margin-right: 12px;
+  background-color: #6b7280;
+  color: black;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  cursor: pointer;
+  height: 40px;
+}
+
+.upload-blogs-form button {
+  padding: 10px 16px;
+  background-color: #008cdd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.upload-blogs-form button:hover {
+  background-color: #0375b8;
+}
+
+/* Upload images */
+
+.upload-image-section {
+  padding: 100px 5% 30px 5%;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+}
+
+.upload-image-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  gap: 20px;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  max-width: 350px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.upload-image-container h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.upload-image-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+}
+
+.upload-image-form label {
+  font-weight: bold;
+  color: black;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.upload-image-form input[type="file"] {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f9f9f9;
+  height: 40px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.upload-image-form input[type="file"]::file-selector-button {
+  padding: 8px 12px;
+  margin-right: 12px;
+  background-color: #6b7280;
+  color: black;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  cursor: pointer;
+  height: 40px;
+}
+
+.upload-image-form button {
+  padding: 10px 16px;
+  background-color: #008cdd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.upload-image-form button:hover {
+  background-color: #0375b8;
 }
